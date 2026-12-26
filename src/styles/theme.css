@@ -1,0 +1,119 @@
+@import "tailwindcss" source("../");
+[data-theme="light-studio"],
+:root {
+  color-scheme: light;
+  --bg: #fafaf8;
+  --surface: #f1f0ec;
+  --card: #ffffff;
+  --ink: #151515;
+  --ink-2: #5c5c58;
+  --line: #e3e1da;
+  --primary: #1f2a24;
+  --on-primary: #fafaf8;
+  --accent: #3f5b4a;
+  --sale: #b42318;
+  --success: #15603a;
+  --focus: #3f5b4a;
+  --overlay: #15151566;
+}
+[data-theme="midnight"] {
+  color-scheme: dark;
+  --bg: #0e0f12;
+  --surface: #17191f;
+  --card: #1d2027;
+  --ink: #f3f2ee;
+  --ink-2: #a5a7ae;
+  --line: #2a2d36;
+  --primary: #c8a97e;
+  --on-primary: #0e0f12;
+  --accent: #c8a97e;
+  --sale: #f0705f;
+  --success: #5cc48f;
+  --focus: #c8a97e;
+  --overlay: #0e0f12aa;
+}
+[data-theme="warm-clay"] {
+  color-scheme: light;
+  --bg: #fbf6f1;
+  --surface: #f3e6da;
+  --card: #fffdf9;
+  --ink: #2b1d18;
+  --ink-2: #5b463d;
+  --line: #e6d3c2;
+  --primary: #8a3b24;
+  --on-primary: #fbf6f1;
+  --accent: #c2703d;
+  --sale: #a3361f;
+  --success: #2f6b4f;
+  --focus: #8a3b24;
+}
+[data-theme="ocean"] {
+  color-scheme: light;
+  --bg: #ffffff;
+  --surface: #eef3f9;
+  --card: #ffffff;
+  --ink: #0f1e33;
+  --ink-2: #44566e;
+  --line: #d8e2ee;
+  --primary: #1b4b8f;
+  --on-primary: #ffffff;
+  --accent: #3c78c8;
+  --sale: #b42318;
+  --success: #15603a;
+  --focus: #1b4b8f;
+}
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-line: var(--line);
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-accent: var(--accent);
+  --color-sale: var(--sale);
+  --color-success: var(--success);
+  --color-focus: var(--focus);
+}
+:root {
+  --swatch-clay: #b97756;
+  --swatch-ink: #22242b;
+  --swatch-indigo: #34476b;
+  --swatch-oat: #d7c9b0;
+  --swatch-espresso: #59402f;
+  --swatch-chalk: #f1eee6;
+  --swatch-slate: #6c7984;
+  --swatch-blue: #4b78a0;
+}
+.color-clay {
+  --swatch: var(--swatch-clay);
+}
+.color-ink {
+  --swatch: var(--swatch-ink);
+}
+.color-indigo {
+  --swatch: var(--swatch-indigo);
+}
+.color-oat {
+  --swatch: var(--swatch-oat);
+}
+.color-espresso {
+  --swatch: var(--swatch-espresso);
+}
+.color-chalk {
+  --swatch: var(--swatch-chalk);
+}
+.color-slate {
+  --swatch: var(--swatch-slate);
+}
+.color-blue {
+  --swatch: var(--swatch-blue);
+}
+
+:root {
+  --swatch-rose: #d7a8b0;
+}
+.color-rose {
+  --swatch: var(--swatch-rose);
+}

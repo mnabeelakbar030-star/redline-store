@@ -1,0 +1,174 @@
+{
+  "screens": [
+    {
+      "deviceType": "DESKTOP",
+      "height": "5248",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/93b41955ba0048768a8d9576a70580e3:download",
+        "mimeType": "text/html",
+        "name": "projects/11619386495405796794/screens/93b41955ba0048768a8d9576a70580e3/fileEntries/html"
+      },
+      "name": "projects/11619386495405796794/screens/93b41955ba0048768a8d9576a70580e3",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/screenshot_00065fdc2741a9c804e7412f091644de:download",
+        "mimeType": "image/png",
+        "name": "projects/11619386495405796794/screens/93b41955ba0048768a8d9576a70580e3/fileEntries/screenshot"
+      },
+      "title": "04 - Cart & Bag Review",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "3168",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/07838986a63145228d4754b41cff407b:download",
+        "mimeType": "text/html",
+        "name": "projects/11619386495405796794/screens/07838986a63145228d4754b41cff407b/fileEntries/html"
+      },
+      "name": "projects/11619386495405796794/screens/07838986a63145228d4754b41cff407b",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/screenshot_00065fdc524107c4023bf9f6a8269da1:download",
+        "mimeType": "image/png",
+        "name": "projects/11619386495405796794/screens/07838986a63145228d4754b41cff407b/fileEntries/screenshot"
+      },
+      "title": "05 - Desktop Checkout",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "4466",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/7306427f878e46ea8cdf282665703aa5:download",
+        "mimeType": "text/html",
+        "name": "projects/11619386495405796794/screens/7306427f878e46ea8cdf282665703aa5/fileEntries/html"
+      },
+      "name": "projects/11619386495405796794/screens/7306427f878e46ea8cdf282665703aa5",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/screenshot_00065fdc27a942cb04e7412f091644de:download",
+        "mimeType": "image/png",
+        "name": "projects/11619386495405796794/screens/7306427f878e46ea8cdf282665703aa5/fileEntries/screenshot"
+      },
+      "title": "02 - Shop Catalog",
+      "width": "3456"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "4124",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/b3a97702b61343d9b261e2756c4f3f66:download",
+        "mimeType": "text/html",
+        "name": "projects/11619386495405796794/screens/b3a97702b61343d9b261e2756c4f3f66/fileEntries/html"
+      },
+      "name": "projects/11619386495405796794/screens/b3a97702b61343d9b261e2756c4f3f66",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/screenshot_00065fdc9af2652205f13761892806ee:download",
+        "mimeType": "image/png",
+        "name": "projects/11619386495405796794/screens/b3a97702b61343d9b261e2756c4f3f66/fileEntries/screenshot"
+      },
+      "title": "09 - Contact & FAQ",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "10322",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/82052a673094465e82e49711da807a68:download",
+        "mimeType": "text/html",
+        "name": "projects/11619386495405796794/screens/82052a673094465e82e49711da807a68/fileEntries/html"
+      },
+      "name": "projects/11619386495405796794/screens/82052a673094465e82e49711da807a68",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/screenshot_00065fdc9ac9095c023be8966d2a0e82:download",
+        "mimeType": "image/png",
+        "name": "projects/11619386495405796794/screens/82052a673094465e82e49711da807a68/fileEntries/screenshot"
+      },
+      "title": "08 - About / Brand Story",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "2896",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/500f78fc4b944a35b1740f681fc04146:download",
+        "mimeType": "text/html",
+        "name": "projects/11619386495405796794/screens/500f78fc4b944a35b1740f681fc04146/fileEntries/html"
+      },
+      "name": "projects/11619386495405796794/screens/500f78fc4b944a35b1740f681fc04146",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/screenshot_00065fdc5316ec3204e7412f091644de:download",
+        "mimeType": "image/png",
+        "name": "projects/11619386495405796794/screens/500f78fc4b944a35b1740f681fc04146/fileEntries/screenshot"
+      },
+      "title": "07 - Cart Drawer & Empty State",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "8344",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/ed1df46310d44bf7aaf64fe02b3b755d:download",
+        "mimeType": "text/html",
+        "name": "projects/11619386495405796794/screens/ed1df46310d44bf7aaf64fe02b3b755d/fileEntries/html"
+      },
+      "name": "projects/11619386495405796794/screens/ed1df46310d44bf7aaf64fe02b3b755d",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/screenshot_00065fdc283fc47b09689723b4309fb0:download",
+        "mimeType": "image/png",
+        "name": "projects/11619386495405796794/screens/ed1df46310d44bf7aaf64fe02b3b755d/fileEntries/screenshot"
+      },
+      "title": "01 - Homepage / Lookbook",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "7072",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/ec4abcfaa1ab40e5a565c03902854e05:download",
+        "mimeType": "text/html",
+        "name": "projects/11619386495405796794/screens/ec4abcfaa1ab40e5a565c03902854e05/fileEntries/html"
+      },
+      "name": "projects/11619386495405796794/screens/ec4abcfaa1ab40e5a565c03902854e05",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/screenshot_00065fdc27d893a7023bda59d31c4b25:download",
+        "mimeType": "image/png",
+        "name": "projects/11619386495405796794/screens/ec4abcfaa1ab40e5a565c03902854e05/fileEntries/screenshot"
+      },
+      "title": "03 - Product Detail Page",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "4866",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/45fefc9afc4d485da65931595ff00aff:download",
+        "mimeType": "text/html",
+        "name": "projects/11619386495405796794/screens/45fefc9afc4d485da65931595ff00aff/fileEntries/html"
+      },
+      "name": "projects/11619386495405796794/screens/45fefc9afc4d485da65931595ff00aff",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/screenshot_00065fdc99f04f2e09689723b4309fb0:download",
+        "mimeType": "image/png",
+        "name": "projects/11619386495405796794/screens/45fefc9afc4d485da65931595ff00aff/fileEntries/screenshot"
+      },
+      "title": "10 - 404 Not Found",
+      "width": "2560"
+    },
+    {
+      "deviceType": "DESKTOP",
+      "height": "4634",
+      "htmlCode": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/3d6c4fd60ed541e9b68a2937ff65fe2d:download",
+        "mimeType": "text/html",
+        "name": "projects/11619386495405796794/screens/3d6c4fd60ed541e9b68a2937ff65fe2d/fileEntries/html"
+      },
+      "name": "projects/11619386495405796794/screens/3d6c4fd60ed541e9b68a2937ff65fe2d",
+      "screenshot": {
+        "downloadUrl": "https://stitch.googleapis.com/v1/projects/11619386495405796794/files/screenshot_00065fdc5224a5f8044f4603e11f4e81:download",
+        "mimeType": "image/png",
+        "name": "projects/11619386495405796794/screens/3d6c4fd60ed541e9b68a2937ff65fe2d/fileEntries/screenshot"
+      },
+      "title": "06 - Order Confirmation",
+      "width": "2560"
+    }
+  ]
+}

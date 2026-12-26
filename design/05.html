@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_blank" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"surface":"#fcf9f8","error":"#ba1a1a","surface-dim":"#dcd9d9","on-primary":"#ffffff","surface-container-low":"#f6f3f2","surface-container-highest":"#e5e2e1","inverse-on-surface":"#f3f0ef","on-secondary-fixed-variant":"#314d3c","surface-container-high":"#eae7e7","outline":"#737874","on-tertiary-container":"#fa5643","surface-variant":"#e5e2e1","on-primary-container":"#859289","tertiary-fixed":"#ffdad5","surface-container-lowest":"#ffffff","on-secondary-container":"#4c6957","secondary-container":"#c8e7d1","secondary-fixed":"#caead4","background":"#fcf9f8","secondary":"#486553","surface-tint":"#55615a","on-surface":"#1c1b1b","on-tertiary-fixed":"#410000","surface-container":"#f0edec","on-tertiary-fixed-variant":"#930303","inverse-primary":"#bdcac1","on-error":"#ffffff","error-container":"#ffdad6","outline-variant":"#c3c8c3","tertiary":"#310000","tertiary-fixed-dim":"#ffb4a8","on-primary-fixed-variant":"#3e4943","on-secondary-fixed":"#042013","on-tertiary":"#ffffff","inverse-surface":"#313030","tertiary-container":"#580000","on-error-container":"#93000a","primary-container":"#1f2a24","primary-fixed-dim":"#bdcac1","primary":"#0b1510","on-primary-fixed":"#131e18","on-secondary":"#ffffff","on-background":"#1c1b1b","surface-bright":"#fcf9f8","primary-fixed":"#d9e6dc","secondary-fixed-dim":"#afceb9","on-surface-variant":"#434844"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-md":"1rem","margin":"1.5rem","space-lg":"1.5rem","space-xl":"2.5rem","margin-desktop":"3rem","gutter":"1.5rem","space-sm":"0.75rem","space-xs":"0.5rem","gutter-desktop":"2rem"},fontFamily:{"headline-lg":["Playfair Display"],"body-sm":["Manrope"],"body-md":["Manrope"],"label-sm":["Manrope"],"label-caps":["Manrope"],"display-hero":["Playfair Display"],"body-lg":["Manrope"],"headline-lg-mobile":["Playfair Display"],"headline-sm":["Playfair Display"],"label-md":["Manrope"],"headline-md":["Playfair Display"],"display-hero-mobile":["Playfair Display"]},fontSize:{"headline-lg":["44px",{"lineHeight":"52px","letterSpacing":"-0.015em","fontWeight":"400"}],"body-sm":["13px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"400"}],"body-md":["15px",{"lineHeight":"24px","letterSpacing":"0em","fontWeight":"400"}],"label-sm":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"500"}],"label-caps":["11px",{"lineHeight":"16px","letterSpacing":"0.08em","fontWeight":"600"}],"display-hero":["64px",{"lineHeight":"72px","letterSpacing":"-0.02em","fontWeight":"400"}],"body-lg":["18px",{"lineHeight":"28px","letterSpacing":"-0.005em","fontWeight":"400"}],"headline-lg-mobile":["32px",{"lineHeight":"40px","letterSpacing":"-0.01em","fontWeight":"400"}],"headline-sm":["22px",{"lineHeight":"28px","letterSpacing":"0em","fontWeight":"500"}],"label-md":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"500"}],"headline-md":["28px",{"lineHeight":"36px","letterSpacing":"-0.01em","fontWeight":"500"}],"display-hero-mobile":["40px",{"lineHeight":"48px","letterSpacing":"-0.01em","fontWeight":"400"}]}}}}</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-secondary-container selection:text-on-secondary-container"><main class="w-full min-h-screen bg-surface"><div class="flex flex-col w-full text-on-surface">
+<!-- Top Utility Bar & Breadcrumb Navigation -->
+<header class="w-full bg-surface py-6 px-6 lg:px-12">
+<div class="max-w-[1440px] mx-auto flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="flex items-center gap-3">
+<span class="font-headline-sm text-headline-sm tracking-tight text-primary uppercase">Éditions d'Art</span>
+<span class="text-outline-variant font-body-sm text-body-sm">/</span>
+<span class="font-label-caps text-label-caps text-outline tracking-widest uppercase">Direct Flagship</span>
+</div>
+<!-- Step Progress Bar -->
+<nav aria-label="Checkout Progress" class="flex items-center gap-4">
+<a class="flex items-center gap-2 group transition-opacity hover:opacity-75" href="#cart">
+<span class="font-label-caps text-label-caps text-on-surface-variant">01</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant tracking-wide">Cart</span>
+</a>
+<span class="w-8 h-[1px] bg-surface-container-highest"></span>
+<div class="flex items-center gap-2">
+<span class="w-5 h-5 rounded-full bg-primary text-on-primary font-label-caps text-[10px] flex items-center justify-center">02</span>
+<span class="font-label-md text-label-md text-primary font-medium tracking-wide">Details</span>
+</div>
+<span class="w-8 h-[1px] bg-surface-container-highest"></span>
+<div class="flex items-center gap-2 opacity-40">
+<span class="font-label-caps text-label-caps text-on-surface-variant">03</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant tracking-wide">Confirmation</span>
+</div>
+</nav>
+</div>
+</header>
+<!-- Main Checkout Area -->
+<main class="w-full max-w-[1440px] mx-auto px-6 lg:px-12 py-8 lg:py-16">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-start">
+<!-- Left Column: Checkout Steps & Forms (Columns 1-7) -->
+<div class="lg:col-span-7 flex flex-col gap-12">
+<!-- Section 1: Contact Information -->
+<section class="flex flex-col gap-6">
+<div class="flex items-baseline justify-between">
+<h2 class="font-headline-md text-headline-md text-primary tracking-tight">Contact Information</h2>
+<div class="font-body-sm text-body-sm text-on-surface-variant">
+              Already a client? 
+              <button class="text-primary font-medium underline underline-offset-4 hover:opacity-70 transition-opacity" type="button">Sign in</button>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-caps text-label-caps text-on-surface-variant tracking-wider uppercase" for="checkout-email">Email Address *</label>
+<div class="relative">
+<input aria-describedby="email-error" aria-invalid="true" class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md transition-all outline-none border border-error focus:ring-1 focus:ring-error shadow-sm" id="checkout-email" type="email" value="helena.vane@archival"/>
+<span class="material-symbols-outlined absolute right-3.5 top-1/2 -translate-y-1/2 text-error text-[20px]">error</span>
+</div>
+<p class="font-body-sm text-body-sm text-error flex items-center gap-1.5 mt-0.5" id="email-error">
+              Please enter a valid email address
+            </p>
+</div>
+<!-- Marketing Checkbox -->
+<label class="flex items-center gap-3.5 cursor-pointer group select-none">
+<div class="relative flex items-center justify-center w-5 h-5 rounded-[3px] bg-primary text-on-primary transition-colors">
+<input checked="" class="peer sr-only" type="checkbox"/>
+<span class="material-symbols-outlined text-[16px] leading-none">check</span>
+</div>
+<span class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors">
+              Keep me updated on news and seasonal drops
+            </span>
+</label>
+</section>
+<!-- Divider Line -->
+<div class="w-full h-[1px] bg-surface-container-highest"></div>
+<!-- Section 2: Shipping Address -->
+<section class="flex flex-col gap-6">
+<div class="flex items-baseline justify-between">
+<h2 class="font-headline-md text-headline-md text-primary tracking-tight">Shipping Destination</h2>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-widest">Global Courier</span>
+</div>
+<!-- Name Row -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps text-on-surface-variant tracking-wider uppercase" for="first-name">First Name *</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md transition-all outline-none border border-outline-variant focus:border-primary shadow-sm" id="first-name" type="text" value="Helena"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps text-on-surface-variant tracking-wider uppercase" for="last-name">Last Name *</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md transition-all outline-none border border-outline-variant focus:border-primary shadow-sm" id="last-name" type="text" value="Vane"/>
+</div>
+</div>
+<!-- Address 1 -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps text-on-surface-variant tracking-wider uppercase" for="address-line1">Street Address *</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md transition-all outline-none border border-outline-variant focus:border-primary shadow-sm" id="address-line1" type="text" value="48 Rue des Francs-Bourgeois"/>
+</div>
+<!-- Apartment / Suite (Optional) -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center">
+<label class="font-label-caps text-label-caps text-on-surface-variant tracking-wider uppercase" for="address-line2">Apartment, Suite, Unit</label>
+<span class="font-body-sm text-body-sm text-outline">Optional</span>
+</div>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md placeholder:text-outline-variant transition-all outline-none border border-outline-variant focus:border-primary shadow-sm" id="address-line2" placeholder="Apartment 3B, Courtyard Level" type="text"/>
+</div>
+<!-- City, Region, Postal -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps text-on-surface-variant tracking-wider uppercase" for="city">City *</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md transition-all outline-none border border-outline-variant focus:border-primary shadow-sm" id="city" type="text" value="Paris"/>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps text-on-surface-variant tracking-wider uppercase" for="region">Region / State *</label>
+<div class="relative">
+<select class="w-full h-12 px-4 pr-10 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md appearance-none transition-all outline-none border border-outline-variant focus:border-primary shadow-sm cursor-pointer" id="region">
+<option selected="">Île-de-France</option>
+<option>Auvergne-Rhône-Alpes</option>
+<option>Provence-Alpes-Côte d'Azur</option>
+<option>Nouvelle-Aquitaine</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none text-on-surface-variant text-[20px]">expand_more</span>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-caps text-label-caps text-on-surface-variant tracking-wider uppercase" for="postal-code">Postal Code *</label>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md transition-all outline-none border border-outline-variant focus:border-primary shadow-sm" id="postal-code" type="text" value="75004"/>
+</div>
+</div>
+<!-- Phone Number -->
+<div class="flex flex-col gap-1.5">
+<div class="flex justify-between items-center">
+<label class="font-label-caps text-label-caps text-on-surface-variant tracking-wider uppercase" for="phone">Phone Number</label>
+<span class="font-body-sm text-body-sm text-outline">For delivery coordination</span>
+</div>
+<input class="w-full h-12 px-4 rounded-lg bg-surface-container-lowest text-on-surface font-body-md text-body-md transition-all outline-none border border-outline-variant focus:border-primary shadow-sm" id="phone" type="tel" value="+33 1 42 68 55 00"/>
+</div>
+<!-- Delivery Method Radio Cards -->
+<div class="flex flex-col gap-3 pt-2">
+<span class="font-label-caps text-label-caps text-on-surface-variant tracking-wider uppercase">Delivery Method</span>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Card 1: Standard (Selected) -->
+<label class="relative flex items-center justify-between p-4 rounded-lg border-2 border-primary bg-surface-container-lowest cursor-pointer transition-all shadow-sm">
+<div class="flex items-center gap-3.5">
+<div class="w-5 h-5 rounded-full border border-primary flex items-center justify-center">
+<div class="w-2.5 h-2.5 rounded-full bg-primary"></div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary font-medium">Standard</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Archival presentation boxing</span>
+</div>
+</div>
+<input checked="" class="sr-only" name="delivery_method" type="radio"/>
+</label>
+<!-- Card 2: Express -->
+<label class="relative flex items-center justify-between p-4 rounded-lg border border-outline-variant bg-surface-container-lowest hover:border-outline cursor-pointer transition-all">
+<div class="flex items-center gap-3.5">
+<div class="w-5 h-5 rounded-full border border-outline-variant flex items-center justify-center">
+<div class="w-2.5 h-2.5 rounded-full bg-transparent"></div>
+</div>
+<div class="flex flex-col">
+<span class="font-label-md text-label-md text-primary font-medium">Express</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Priority climate freight</span>
+</div>
+</div>
+<input class="sr-only" name="delivery_method" type="radio"/>
+</label>
+</div>
+</div>
+</section>
+<!-- Divider Line -->
+<div class="w-full h-[1px] bg-surface-container-highest"></div>
+<!-- Section 3: Payment & Demo Banner -->
+<section class="flex flex-col gap-6">
+<div class="flex items-baseline justify-between">
+<h2 class="font-headline-md text-headline-md text-primary tracking-tight">Payment Authorization</h2>
+<span class="font-label-caps text-label-caps text-on-surface-variant tracking-wider uppercase">Sandbox Environment</span>
+</div>
+<!-- Elegant Demo Banner (Strictly NO credit card input fields) -->
+<div class="p-6 rounded-xl bg-surface-container-low border border-surface-container-high flex flex-col gap-3">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-[18px]">lock</span>
+</div>
+<p class="font-label-md text-label-md text-primary font-medium">
+                Demo checkout: no payment is taken. This is an interactive design preview.
+              </p>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant pl-11">
+              All transactions in this showcase simulate authentic logistics flows. Your personal financial information is never requested or retained.
+            </p>
+</div>
+<!-- Primary Pill Button -->
+<button class="w-full min-h-[52px] py-4 px-8 rounded-full bg-primary text-on-primary font-label-md text-label-md tracking-wider uppercase font-semibold transition-transform active:scale-[0.99] hover:opacity-90 shadow-md flex items-center justify-center gap-2" type="button">
+<span>Place demo order</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+<!-- Security Badge Footer -->
+<div class="flex flex-wrap items-center justify-center gap-6 py-2 text-on-surface-variant font-label-sm text-label-sm">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">verified_user</span>
+<span>256-Bit SSL Encrypted</span>
+</div>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">shield</span>
+<span>Strict Privacy Guarantee</span>
+</div>
+<span class="w-1 h-1 rounded-full bg-outline-variant"></span>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-secondary">package_2</span>
+<span>Carbon-Neutral Dispatch</span>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Sticky Order Summary Card (Columns 8-12) -->
+<aside class="lg:col-span-5 lg:sticky lg:top-8 flex flex-col gap-6">
+<div class="rounded-xl border border-surface-container-high bg-surface-container-low p-6 lg:p-8 flex flex-col gap-6 shadow-sm">
+<div class="flex items-baseline justify-between border-b border-surface-container-highest pb-4">
+<h3 class="font-headline-sm text-headline-sm text-primary">Summary</h3>
+<span class="font-label-caps text-label-caps text-on-surface-variant uppercase tracking-wider">2 Pieces</span>
+</div>
+<!-- Line Items -->
+<div class="flex flex-col gap-6">
+<!-- Item 1 -->
+<div class="flex gap-4">
+<div class="relative w-20 h-24 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container border border-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Editorial still life of a luxury relaxed cashmere mockneck knit sweater in oatmeal melange, soft studio daylight, rich tactile wool weave detail, minimal styling on neutral tone background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmLw7NulAQKaqsZVAnuS16ksWRkPDWBnNIaHRK-tFMtPPCJNXsjZgvQUUhoqXa1WCqwa75PD6r_k6z0VE1decNbupHd_f1mVoFWklP_IHbp5H2tTzawLIKuQCspIVbSdSZW0p_8j7-r7S4NPjKhf4Wblqukt5YvL5r0cBQ1THPbaihm9WtOQ-wgEwwsVXe7sJHIF3SmSiQxfiyosayxxvVKhVMQPr9gV5_NQZ1LjL-"/>
+<span class="absolute top-1.5 right-1.5 w-5 h-5 rounded-full bg-primary text-on-primary font-label-caps text-[10px] flex items-center justify-center">1</span>
+</div>
+<div class="flex flex-col justify-between flex-grow min-w-0">
+<div class="flex flex-col">
+<span class="font-headline-sm text-[17px] leading-snug text-primary truncate">No. 04 Relaxed Cashmere Mockneck</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Oatmeal Melange · Size M</span>
+</div>
+<div class="font-label-md text-label-md text-primary font-medium">$420.00</div>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="flex gap-4">
+<div class="relative w-20 h-24 rounded-lg overflow-hidden flex-shrink-0 bg-surface-container border border-surface-container-highest">
+<img class="w-full h-full object-cover" data-alt="Editorial catalog shot of a tailored structured twill trench coat in bone white, sharp lapels, horn buttons, premium woven organic cotton gabardine, calm Parisian aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdDaVYZlEWnvUD4STjAxL_cuu0gbS3chLGAHgYRwTriaRPnJVLiMTFe9LzgYkDqS4on20GPwdiVUaTbxlwnz-MvCUucPrk7-FeTTAp43ur9AkcFy6gRhwio3hqJ93tmEZme9Pp_SNX9A-uwcpjU89aJyVOhhEYQvS88aiv5ZVkHUuve8gxOfpJvVMEgj_Np6vE5MVjpdglajxwHYPZZH7Mrjzat6Q8zz-bAAIrKFvP"/>
+<span class="absolute top-1.5 right-1.5 w-5 h-5 rounded-full bg-primary text-on-primary font-label-caps text-[10px] flex items-center justify-center">1</span>
+</div>
+<div class="flex flex-col justify-between flex-grow min-w-0">
+<div class="flex flex-col">
+<span class="font-headline-sm text-[17px] leading-snug text-primary truncate">Structured Twill Trench Coat</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Bone · Size L</span>
+</div>
+<div class="font-label-md text-label-md text-primary font-medium">$690.00</div>
+</div>
+</div>
+</div>
+<!-- Divider -->
+<div class="w-full h-[1px] bg-surface-container-highest"></div>
+<!-- Promo Code Input -->
+<div class="flex gap-2">
+<input class="flex-grow h-11 px-3.5 rounded-lg bg-surface-container-lowest text-on-surface font-body-sm text-body-sm placeholder:text-outline-variant transition-all outline-none border border-outline-variant focus:border-primary shadow-sm" placeholder="Gift code or archive pass" type="text"/>
+<button class="h-11 px-5 rounded-full border border-primary text-primary font-label-md text-label-md hover:bg-surface-container-lowest transition-colors" type="button">
+              Apply
+            </button>
+</div>
+<!-- Calculations -->
+<div class="flex flex-col gap-3 border-t border-surface-container-highest pt-4 font-body-md text-body-md">
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Subtotal</span>
+<span class="text-on-surface font-medium">$1,110.00</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Shipping</span>
+<span class="text-secondary font-medium">Complimentary Demo</span>
+</div>
+<div class="flex justify-between items-center text-on-surface-variant">
+<span>Estimated Taxes</span>
+<span class="text-on-surface font-medium">$88.80</span>
+</div>
+<div class="flex justify-between items-baseline border-t border-surface-container-highest pt-4">
+<span class="font-label-md text-label-md text-primary uppercase tracking-wider font-semibold">Total</span>
+<div class="flex items-baseline gap-1.5">
+<span class="font-label-caps text-label-caps text-outline">USD</span>
+<span class="font-headline-md text-headline-md text-primary font-medium">$1,198.80</span>
+</div>
+</div>
+</div>
+<!-- Back to Bag Navigation Link -->
+<div class="pt-2 text-center">
+<a class="inline-flex items-center gap-1.5 font-body-sm text-body-sm text-on-surface-variant hover:text-primary transition-colors underline underline-offset-4" href="#bag">
+<span class="material-symbols-outlined text-[16px]">west</span>
+<span>Back to Bag</span>
+</a>
+</div>
+</div>
+<!-- Editorial Provenance Note -->
+<div class="px-4 py-3 rounded-lg bg-surface-container text-on-surface-variant text-[12px] font-body-sm leading-relaxed border border-surface-container-high">
+          Crafted in small-batch runs between Tuscany and Biella. All garments arrive in certified zero-single-use-plastic, water-resistant vegetable parchment packaging.
+        </div>
+</aside>
+</div>
+</main>
+<!-- Floating Theme Switcher at bottom-center -->
+<aside aria-label="Palette Controller" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50">
+<div class="flex items-center gap-1 p-1.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-md border border-outline-variant shadow-lg">
+<button class="theme-pill px-3.5 py-1.5 rounded-full text-xs font-label-md transition-all bg-primary text-on-primary font-medium" data-theme-set="light-studio" type="button">
+        Light Studio
+      </button>
+<button class="theme-pill px-3.5 py-1.5 rounded-full text-xs font-label-md transition-all text-on-surface-variant hover:text-on-surface" data-theme-set="warm-parchment" type="button">
+        Warm Parchment
+      </button>
+<button class="theme-pill px-3.5 py-1.5 rounded-full text-xs font-label-md transition-all text-on-surface-variant hover:text-on-surface" data-theme-set="olive-archive" type="button">
+        Olive Archive
+      </button>
+<button class="theme-pill px-3.5 py-1.5 rounded-full text-xs font-label-md transition-all text-on-surface-variant hover:text-on-surface" data-theme-set="midnight-atelier" type="button">
+        Midnight Atelier
+      </button>
+</div>
+</aside>
+<!-- Client-side Interactive Switching Logic -->
+<script>
+    (function initThemeSwitcher() {
+      const themes = {
+        'light-studio': {
+          surface: '#fcf9f8',
+          onSurface: '#1c1b1b',
+          primary: '#0b1510',
+          onPrimary: '#ffffff',
+          container: '#f0edec',
+          containerLow: '#f6f3f2'
+        },
+        'warm-parchment': {
+          surface: '#f7f4ee',
+          onSurface: '#24211e',
+          primary: '#2e2722',
+          onPrimary: '#ffffff',
+          container: '#ece7dc',
+          containerLow: '#f2eee5'
+        },
+        'olive-archive': {
+          surface: '#f4f5f2',
+          onSurface: '#18201a',
+          primary: '#243429',
+          onPrimary: '#ffffff',
+          container: '#e5e9e3',
+          containerLow: '#ebefe9'
+        },
+        'midnight-atelier': {
+          surface: '#121413',
+          onSurface: '#edebe8',
+          primary: '#f4f2ee',
+          onPrimary: '#0b1510',
+          container: '#1e2120',
+          containerLow: '#171a19'
+        }
+      };
+
+      const buttons = document.querySelectorAll('.theme-pill');
+      buttons.forEach(button => {
+        button.addEventListener('click', () => {
+          const selected = button.getAttribute('data-theme-set');
+          buttons.forEach(b => {
+            b.classList.remove('bg-primary', 'text-on-primary', 'font-medium');
+            b.classList.add('text-on-surface-variant');
+          });
+          button.classList.add('bg-primary', 'text-on-primary', 'font-medium');
+          button.classList.remove('text-on-surface-variant');
+
+          const t = themes[selected];
+          if (t) {
+            document.documentElement.style.setProperty('--theme-bg-override', t.surface);
+          }
+        });
+      });
+    })();
+  </script>
+</div></main></body></html>
